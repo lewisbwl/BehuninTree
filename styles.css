@@ -932,6 +932,16 @@ body {
   text-align: center;
 }
 
+.footer-legal-link {
+  margin-left: 0.75rem;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.footer-legal-link:hover {
+  color: #fff;
+}
+
 /* ========== Responsive ========== */
 @media (max-width: 1024px) {
   .footer-inner {
@@ -1067,6 +1077,18 @@ body {
   color: var(--stone-700);
   line-height: 1.8;
   margin-bottom: 1.25rem;
+}
+
+.article-content > ul {
+  color: var(--stone-700);
+  line-height: 1.8;
+  margin: 0 0 1.25rem 1.5rem;
+}
+
+.article-content p a {
+  color: var(--green-700);
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .article-highlight {
