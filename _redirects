@@ -6,3 +6,43 @@
 # The trailing ! forces this rule. Without it Netlify serves the real file that
 # exists at the path and never evaluates the redirect.
 /all-jpgs/*    /410.html    410!
+
+# Old WordPress URLs (behunintree.com before the move to Netlify, Dec 2026).
+# 301 so search engines and old links land on the matching new page.
+/about-us/                              /#about                          301
+/certified-arborist/                    /#arborist                       301
+/contact/                               /#contact                        301
+/gallery/                               /                                301
+/home/                                  /                                301
+/home-2/                                /                                301
+/sitemap/                               /                                301
+/services-2/                            /services                        301
+/services/tree-removal/                 /services#tree-care              301
+/services/tree-transplant/              /services#tree-care              301
+/tree-pruning-trimming/                 /services#tree-care              301
+/shrub-pruning-trimming/                /services#tree-care              301
+/tree-healthcare/                       /services#tree-care              301
+/pine-bark-beetle/                      /services#tree-care              301
+/new-wats-chemical-treatment/           /services#tree-care              301
+/incorrect-pruning-practices/           /answers                         301
+/what-should-correct-pruning-look-like/ /answers                         301
+/landscape-design/                      /services#landscape              301
+/sprinklers/                            /services#landscape              301
+/annual-flower-planting/                /services#landscape              301
+/outdoor-living-spaces/                 /services#landscape              301
+/hydro-seeding/                         /services#landscape              301
+/backyard-artscape/                     /services#landscape              301
+/holiday-and-event-lighting/            /services                        301
+/save-water/                            /precision-canopy-management     301
+/proper-tree-care/                      /blog                            301
+/crown-cleaning-and-crown-thinning/     /blog                            301
+/crown-raising-and-crown-reduction/     /blog                            301
+/crown-shaping/                         /blog                            301
+/why-restoration-pruning/               /blog                            301
+/over-time-the-dimensions-of-the-shrub-will-increase/ /blog              301
+/prevent-the-need-for-restorative-pruning/ /blog                         301
+/protect-your-investment-by-treating-pine-bark-beetle/ /blog             301
+/air-knifing/                           /blog                            301
+/project/*                              /                                301
+/templates/*                            /                                301
+/feed/                                  /blog                            301
